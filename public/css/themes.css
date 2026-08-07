@@ -1,0 +1,150 @@
+/* Paletas do site. A escolha fica em data-theme no <html> e é salva no
+   navegador (Menu lateral -> Cores). São quatro: branca (padrão), preta,
+   azul escuro e azul claro. */
+
+:root {
+  --radius: 14px;
+  --radius-sm: 10px;
+  --shadow-sm: 0 1px 2px rgba(15, 20, 30, 0.06), 0 2px 8px rgba(15, 20, 30, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 20, 30, 0.12);
+  --shadow-lg: 0 18px 50px rgba(15, 20, 30, 0.22);
+  --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --max-width: 720px;
+  --header-height: 60px;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* Branca — padrão */
+html[data-theme='branco'] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f5f6f8;
+  --sidebar-bg: #f7f8fa;
+  --text: #12141a;
+  --text-muted: #5b6472;
+  --border: #e2e5ea;
+  --border-strong: #cdd2da;
+  --accent: #1f6feb;
+  --accent-contrast: #ffffff;
+  --link: #1a5fd0;
+  --overlay: rgba(12, 16, 24, 0.55);
+
+  --texto-bg: #eaf7ee;
+  --texto-border: #b9e2c6;
+  --texto-accent: #1f8f4b;
+
+  --sim-bg: #fdecec;
+  --sim-border: #f3c2c2;
+  --sim-accent: #cf3838;
+
+  --success: #1f8f4b;
+  --success-contrast: #ffffff;
+  --danger: #cf3838;
+  --warning: #b06a00;
+}
+
+/* Preta — modo escuro máximo */
+html[data-theme='preto'] {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #0c0c0e;
+  --surface-2: #131316;
+  --sidebar-bg: #050506;
+  --text: #f3f4f6;
+  --text-muted: #9aa1ab;
+  --border: #232529;
+  --border-strong: #34373d;
+  --accent: #4c8dff;
+  --accent-contrast: #05070c;
+  --link: #6ea8ff;
+  --overlay: rgba(0, 0, 0, 0.72);
+
+  --texto-bg: #0b1a11;
+  --texto-border: #1f4a2f;
+  --texto-accent: #46d07f;
+
+  --sim-bg: #1c0d0d;
+  --sim-border: #4d2020;
+  --sim-accent: #ff6b6b;
+
+  --success: #35b46a;
+  --success-contrast: #04160b;
+  --danger: #ff6b6b;
+  --warning: #e0a458;
+}
+
+/* Azul escuro — inspirado no modo escuro do Twitter */
+html[data-theme='azul-escuro'] {
+  color-scheme: dark;
+  --bg: #15202b;
+  --surface: #1b2836;
+  --surface-2: #22303f;
+  --sidebar-bg: #192734;
+  --text: #f7f9f9;
+  --text-muted: #8b98a5;
+  --border: #38444d;
+  --border-strong: #4a5964;
+  --accent: #1d9bf0;
+  --accent-contrast: #ffffff;
+  --link: #6fc4ff;
+  --overlay: rgba(8, 15, 22, 0.7);
+
+  --texto-bg: #142f22;
+  --texto-border: #2c5a41;
+  --texto-accent: #56d99a;
+
+  --sim-bg: #351d21;
+  --sim-border: #63343a;
+  --sim-accent: #ff7a85;
+
+  --success: #2fa96b;
+  --success-contrast: #ffffff;
+  --danger: #ff7a85;
+  --warning: #e6b45c;
+}
+
+/* Azul claro — cores pedidas no brief */
+html[data-theme='azul-claro'] {
+  color-scheme: light;
+  --bg: #baf1ff;
+  --surface: #e8fbff;
+  --surface-2: #d3f6ff;
+  --sidebar-bg: #87e7ff;
+  --text: #06303c;
+  --text-muted: #3a6f7e;
+  --border: #7fd6ec;
+  --border-strong: #58bfda;
+  --accent: #0a6d90;
+  --accent-contrast: #ffffff;
+  --link: #075c7d;
+  --overlay: rgba(4, 40, 52, 0.5);
+
+  --texto-bg: #d8f8e4;
+  --texto-border: #86d6a5;
+  --texto-accent: #146d3d;
+
+  --sim-bg: #ffdfdf;
+  --sim-border: #eda1a1;
+  --sim-accent: #b32d2d;
+
+  --success: #14804a;
+  --success-contrast: #ffffff;
+  --danger: #b32d2d;
+  --warning: #8a5300;
+}
+
+/* A tela de login é sempre branca, como pedido no brief. */
+body[data-screen='login'] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f5f6f8;
+  --text: #12141a;
+  --text-muted: #5b6472;
+  --border: #e2e5ea;
+  --border-strong: #cdd2da;
+  --accent: #1f6feb;
+  --accent-contrast: #ffffff;
+  --overlay: rgba(12, 16, 24, 0.55);
+  color-scheme: light;
+}
